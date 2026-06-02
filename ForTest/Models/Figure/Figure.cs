@@ -1,11 +1,12 @@
-﻿using System;
+﻿using Avalonia;
+using Avalonia.Media;
+using System;
 using System.Collections.Generic;
-using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ForTest.Models
+namespace ForTest.Models.Figure
 {
     abstract public class Figure
     {
@@ -18,7 +19,9 @@ namespace ForTest.Models
         public double Width { get; set; }
         public double Height { get; set; }
 
-        public Color Color { get; set; }
+        public IBrush Stroke { get; set; } = Brushes.Black;
+
+        public double StrokeThickness { get; set; } = 2;
 
         public abstract string Name { get; }
 

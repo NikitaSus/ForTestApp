@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\golov\\source\\repos\\ForTest\\ForTest.csproj": {}
+    "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ForTest.csproj": {}
   },
   "projects": {
-    "C:\\Users\\golov\\source\\repos\\ForTest\\ForTest.csproj": {
+    "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ForTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\golov\\source\\repos\\ForTest\\ForTest.csproj",
+        "projectUniqueName": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ForTest.csproj",
         "projectName": "ForTest",
-        "projectPath": "C:\\Users\\golov\\source\\repos\\ForTest\\ForTest.csproj",
+        "projectPath": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ForTest.csproj",
         "packagesPath": "C:\\Users\\golov\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\golov\\source\\repos\\ForTest\\obj\\",
+        "outputPath": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

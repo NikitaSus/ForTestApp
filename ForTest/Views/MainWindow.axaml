@@ -3,6 +3,8 @@
         xmlns:vm="using:ForTest.ViewModels"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:figures="using:ForTest.Models.Figure"
+        xmlns:linq="using:System.Linq"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="ForTest.Views.MainWindow"
         x:DataType="vm:MainWindowViewModel"
@@ -10,10 +12,48 @@
         Title="ForTest">
 
     <Design.DataContext>
-        <!-- This only sets the DataContext for the previewer in an IDE,
-             to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
         <vm:MainWindowViewModel/>
     </Design.DataContext>
+
+    <Window.DataTemplates>
+        <DataTemplate DataType="{x:Type figures:Circle}">
+            <Ellipse Width="{Binding Width}"
+                     Height="{Binding Height}"
+                     Stroke="{Binding Stroke}"
+                     StrokeThickness="{Binding StrokeThickness}"/>
+        </DataTemplate>
+
+        <!--Эллипс-->
+        <DataTemplate DataType="{x:Type figures:Ellipse}">
+            <Ellipse Width="{Binding Width}"
+                     Height="{Binding Height}"
+                     Stroke="{Binding Stroke}"
+                     StrokeThickness="{Binding StrokeThickness}"/>
+        </DataTemplate>
+
+        <!--Треугольник-->
+        <DataTemplate DataType="{x:Type figures:Triangle}">
+            <Polygon Points="{Binding Points}"
+                 Stroke="{Binding Stroke}"
+                 StrokeThickness="{Binding StrokeThickness}"/>
+        </DataTemplate>
+
+        <!--Квадрат-->
+        <DataTemplate DataType="{x:Type figures:Square}">
+            <Rectangle Width="{Binding Width}"
+                   Height="{Binding Height}"
+                   Stroke="{Binding Stroke}"
+                   StrokeThickness="{Binding StrokeThickness}"/>
+        </DataTemplate>
+
+        <!--Четырехугольник-->
+        <DataTemplate DataType="{x:Type figures:Quadrilateral}">
+            <Polygon Points="{Binding Points}"
+                 Stroke="{Binding Stroke}"
+                 StrokeThickness="{Binding StrokeThickness}"/>
+        </DataTemplate>
+
+    </Window.DataTemplates>
 
     <!--<TextBlock Text="{Binding Greeting}" HorizontalAlignment="Center" VerticalAlignment="Center"/>-->
     <Grid ColumnDefinitions="300,*">
@@ -35,9 +75,11 @@
                     Text="Количество фигур"
                     FontSize="16"/>
                 <NumericUpDown 
+                    FormatString="0"
+                    Increment="1"
                     Minimum="1"
                     Maximum="50"
-                    Value="1"
+                    Value="{Binding FigureCount, Mode=TwoWay}"
                     Margin="0,10,0,0"/>
 
                 <TextBlock 
@@ -47,23 +89,32 @@
                 <ComboBox 
                     Width="260"
                     SelectedIndex="0"
-                    Margin="0,10,0,0">
-                    <ComboBoxItem Content="Круг"/>
-                    <ComboBoxItem Content="Эллипс"/>
-                    <ComboBoxItem Content="Треугольник"/>
-                    <ComboBoxItem Content="Квадрат"/>
-                    <ComboBoxItem Content="Четырёхугольник"/>
+                    Margin="0,10,0,0"
+                    ItemsSource="{Binding FigureKinds}"
+                    SelectedItem="{Binding SelectedFigureKind, Mode=TwoWay}">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Description}"/>
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
                 </ComboBox>
 
                 <Button 
                     Width="120"
                     Content="Нарисовать"
-                    Margin="0,10,0,0"/>
+                    Margin="0,10,0,0"
+                    Command="{Binding DrawCommand}"/>
 
                 <Button
                     Width="120"
                     Content="Настройки"
                     Margin="0,10,0,0"/>
+
+                <Button
+                    Width="120"
+                    Content="Очистить поле"
+                    Margin="0,10,0,0"
+                    Command="{Binding ClearFieldCommand}"/>
             </StackPanel>
 
         </Border>
@@ -82,12 +133,29 @@
                 FontWeight="Bold"
                 Margin="0,0,0,12"/>
 
-            <Border 
+            <Border  
                 Grid.Row="1"
                 BorderBrush="#CCCCCC"
                 BorderThickness="1"
                 CornerRadius="8"
-                Background="White"/>
+                Background="White">
+
+                <ItemsControl ItemsSource="{Binding Figures}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <Canvas/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+
+                    <ItemsControl.Styles>
+                        <Style Selector="ContentPresenter">
+                            <Setter Property="Canvas.Left"  Value="{ReflectionBinding X}"/>
+                            <Setter Property="Canvas.Top" Value="{ReflectionBinding Y}"/>
+                        </Style>
+                    </ItemsControl.Styles>
+                </ItemsControl>
+
+            </Border>
         </Grid>
 
     </Grid>

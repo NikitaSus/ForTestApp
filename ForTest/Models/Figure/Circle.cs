@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ForTest.Models
+namespace ForTest.Models.Figure
 {
-    internal class Circle : Figure
+    public class Circle : Figure
     {
         public override string Name => "Круг";
 
