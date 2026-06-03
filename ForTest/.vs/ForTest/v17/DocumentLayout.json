@@ -3,36 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figure\\quadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figure\\quadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\viewmodels\\settingswindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:viewmodels\\settingswindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figurekind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figurekind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figuresettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figuresettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figure\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figure\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figure\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figure\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figure\\figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figure\\figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\views\\settingswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:views\\settingswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\views\\settingswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:views\\settingswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\coloritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\coloritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figurekinditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figurekinditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figurekind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figurekind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figure\\quadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figure\\quadrilateral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figure\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|solutionrelative:models\\figure\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6563B66-46E3-47BE-AE21-444F530A7629}|ForTest.csproj|c:\\users\\golov\\source\\repos\\fortestapp\\fortest\\models\\figure\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,11 +70,96 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "ColorItem.cs",
+              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\ColorItem.cs",
+              "RelativeDocumentMoniker": "Models\\ColorItem.cs",
+              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\ColorItem.cs",
+              "RelativeToolTip": "Models\\ColorItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:19:40.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SettingsWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\SettingsWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\SettingsWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\SettingsWindow.axaml.cs",
+              "RelativeToolTip": "Views\\SettingsWindow.axaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:13:04.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\MainWindow.axaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:05:01.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FigureSettings.cs",
+              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\FigureSettings.cs",
+              "RelativeDocumentMoniker": "Models\\FigureSettings.cs",
+              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\FigureSettings.cs",
+              "RelativeToolTip": "Models\\FigureSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:02:19.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SettingsWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ViewModels\\SettingsWindowViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\SettingsWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ViewModels\\SettingsWindowViewModel.cs",
+              "RelativeToolTip": "ViewModels\\SettingsWindowViewModel.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAIA2wCwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:01:08.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SettingsWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\SettingsWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\SettingsWindow.axaml",
+              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\SettingsWindow.axaml",
+              "RelativeToolTip": "Views\\SettingsWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T19:00:59.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FigureKindItem.cs",
+              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\FigureKindItem.cs",
+              "RelativeDocumentMoniker": "Models\\FigureKindItem.cs",
+              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\FigureKindItem.cs",
+              "RelativeToolTip": "Models\\FigureKindItem.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:37:55.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Ellipse.cs",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\Figure\\Ellipse.cs",
               "RelativeDocumentMoniker": "Models\\Figure\\Ellipse.cs",
@@ -58,37 +167,34 @@
               "RelativeToolTip": "Models\\Figure\\Ellipse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T17:14:07.216Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T17:14:07.216Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "Figure.cs",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\Figure\\Figure.cs",
               "RelativeDocumentMoniker": "Models\\Figure\\Figure.cs",
               "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\Figure\\Figure.cs",
               "RelativeToolTip": "Models\\Figure\\Figure.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAADgvxQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBUAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:52:07.202Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T16:52:07.202Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MainWindow.axaml",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\MainWindow.axaml",
               "RelativeDocumentMoniker": "Views\\MainWindow.axaml",
               "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Views\\MainWindow.axaml",
               "RelativeToolTip": "Views\\MainWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-06-02T16:30:42.792Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T16:30:42.792Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "ViewModelBase.cs",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ViewModels\\ViewModelBase.cs",
               "RelativeDocumentMoniker": "ViewModels\\ViewModelBase.cs",
@@ -96,25 +202,24 @@
               "RelativeToolTip": "ViewModels\\ViewModelBase.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:30:39.034Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T16:30:39.034Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "MainWindowViewModel.cs",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ViewModels\\MainWindowViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
               "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\ViewModels\\MainWindowViewModel.cs",
               "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAswGUAAABGAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwDUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-02T16:26:03.143Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 12,
               "Title": "Quadrilateral.cs",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\Figure\\Quadrilateral.cs",
               "RelativeDocumentMoniker": "Models\\Figure\\Quadrilateral.cs",
@@ -122,12 +227,11 @@
               "RelativeToolTip": "Models\\Figure\\Quadrilateral.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:25:12.165Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T16:25:12.165Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 13,
               "Title": "Square.cs",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\Figure\\Square.cs",
               "RelativeDocumentMoniker": "Models\\Figure\\Square.cs",
@@ -135,12 +239,11 @@
               "RelativeToolTip": "Models\\Figure\\Square.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:21:06.25Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T16:21:06.25Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "FigureKind.cs",
               "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\FigureKind.cs",
               "RelativeDocumentMoniker": "Models\\FigureKind.cs",
@@ -148,21 +251,7 @@
               "RelativeToolTip": "Models\\FigureKind.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:19:14.887Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Triangle.cs",
-              "DocumentMoniker": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\Figure\\Triangle.cs",
-              "RelativeDocumentMoniker": "Models\\Figure\\Triangle.cs",
-              "ToolTip": "C:\\Users\\golov\\source\\repos\\ForTestApp\\ForTest\\Models\\Figure\\Triangle.cs",
-              "RelativeToolTip": "Models\\Figure\\Triangle.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T16:19:24.706Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T16:19:14.887Z"
             }
           ]
         }

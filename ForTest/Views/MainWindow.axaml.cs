@@ -1,4 +1,6 @@
 using Avalonia.Controls;
+using ForTest.Services;
+using ForTest.ViewModels;
 
 namespace ForTest.Views
 {
@@ -7,6 +9,10 @@ namespace ForTest.Views
         public MainWindow()
         {
             InitializeComponent();
+
+            DialogService dialogService = new DialogService(this);
+
+            DataContext = new MainWindowViewModel(dialogService);
         }
     }
 }

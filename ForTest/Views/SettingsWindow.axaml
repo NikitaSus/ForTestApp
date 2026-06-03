@@ -1,0 +1,124 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="using:ForTest.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="ForTest.SettingsWindow"
+        x:DataType="vm:SettingsWindowViewModel"
+        Title="Настройки"
+        Width="400"
+        Height="800"
+        WindowStartupLocation="CenterOwner">
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Disabled">
+
+    <Border Padding="20">
+        <StackPanel Spacing="14">
+
+            <TextBlock Text="Настройки фигуры"
+                       FontSize="22"
+                       FontWeight="Bold"/>
+
+            <!-- Размер фигуры -->
+            <TextBlock Text="Ширина фигуры"/>
+            <NumericUpDown Minimum="10"
+                           Maximum="500"
+                           Increment="1"
+                           FormatString="0"
+                           Value="{Binding Width, Mode=TwoWay}"/>
+
+            <TextBlock Text="Высота фигуры"/>
+            <NumericUpDown Minimum="10"
+                           Maximum="500"
+                           Increment="1"
+                           FormatString="0"
+                           Value="{Binding Height, Mode=TwoWay}"/>
+
+            <TextBlock Text="Толщина линии"/>
+            <NumericUpDown Minimum="1"
+                           Maximum="50"
+                           Increment="1"
+                           FormatString="0"
+                           Value="{Binding StrokeThickness, Mode=TwoWay}"/>
+
+            <TextBlock Text="Цвет линии"/>
+
+            <ComboBox ItemsSource="{Binding Colors}"
+                      SelectedItem="{Binding SelectedColor, Mode=TwoWay}">
+                <ComboBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <Border Width="20"
+                                    Height="20"
+                                    Background="{Binding Brush}"
+                                    BorderBrush="Black"
+                                    BorderThickness="1"/>
+
+                            <TextBlock Text="{Binding Name}"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ComboBox.ItemTemplate>
+            </ComboBox>
+            
+            <Separator/>
+
+            <!-- Координаты первой фигуры -->
+            <TextBlock Text="Координаты 1-ой фигуры"
+                       FontSize="18"
+                       FontWeight="Bold"/>
+
+            <TextBlock Text="Координата X"/>
+            <NumericUpDown Minimum="0"
+                           Maximum="2000"
+                           Increment="1"
+                           FormatString="0"
+                           Value="{Binding X, Mode=TwoWay}"/>
+
+            <TextBlock Text="Координата Y"/>
+            <NumericUpDown Minimum="0"
+                           Maximum="2000"
+                           Increment="1"
+                           FormatString="0"
+                           Value="{Binding Y, Mode=TwoWay}"/>
+
+            <Separator/>
+
+            <!-- Расположение следующих фигур -->
+            <TextBlock Text="Расстояние между фигурами"
+                       FontSize="18"
+                       FontWeight="Bold"/>
+            <NumericUpDown Minimum="0"
+                           Maximum="150"
+                           Increment="1"
+                           FormatString="0"
+                           Value="{Binding Offset, Mode=TwoWay}"/>
+
+            <TextBlock Text="Направление движения"/>
+            <ComboBox>
+                <ComboBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="nt"/>
+                    </DataTemplate>
+                </ComboBox.ItemTemplate>
+            </ComboBox>
+
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        Spacing="10"
+                        Margin="0,20,0,0">
+
+                <Button Content="Сохранить"
+                        Width="100"
+                        Click="SaveButton_Click"/>
+
+                <Button Content="Отмена"
+                        Width="100"
+                        Click="CancelButton_Click"/>
+
+            </StackPanel>
+
+        </StackPanel>
+    </Border>
+    </ScrollViewer>
+</Window>

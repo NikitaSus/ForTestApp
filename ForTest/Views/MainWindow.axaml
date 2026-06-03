@@ -108,7 +108,8 @@
                 <Button
                     Width="120"
                     Content="Настройки"
-                    Margin="0,10,0,0"/>
+                    Margin="0,10,0,0"
+                    Command="{Binding OpenSettingsWindowCommand}"/>
 
                 <Button
                     Width="120"

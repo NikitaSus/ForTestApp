@@ -25,6 +25,8 @@ namespace ForTest.Models.Figure
 
         public abstract string Name { get; }
 
+        public double Offset { get; set; } = 5;
+
         #endregion
     }
 }
