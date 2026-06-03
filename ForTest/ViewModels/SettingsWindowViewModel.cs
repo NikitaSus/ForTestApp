@@ -12,6 +12,11 @@ namespace ForTest.ViewModels
     {
         public List<ColorItem> Colors { get; set; }
 
+        public List<MoveDirectionItem> MoveDirections { get; set; }
+
+        [ObservableProperty]
+        private MoveDirectionItem? selectedMoveDirection;
+
         [ObservableProperty]
         private ColorItem? selectedColor;
 
@@ -37,6 +42,7 @@ namespace ForTest.ViewModels
         {
             // Сначала надо создать цвет иначе будет потом ошибка
             Colors = CreateColors();
+            MoveDirections = CreateMoveDirections();
 
             Width = 50;
             Height = 50;
@@ -50,12 +56,15 @@ namespace ForTest.ViewModels
             {
                 SelectedColor = Colors.FirstOrDefault();
             }
+
+            SelectedMoveDirection = MoveDirections.FirstOrDefault(x => x.Value == MoveDirection.RightDown);
         }
 
         public SettingsWindowViewModel(FigureSettings settings)
         {
             // Сначала надо создать цвет иначе будет потом ошибка
             Colors = CreateColors();
+            MoveDirections = CreateMoveDirections();
 
             Width = Convert.ToDecimal(settings.Width);
             Height = Convert.ToDecimal(settings.Height);
@@ -69,6 +78,13 @@ namespace ForTest.ViewModels
             if (SelectedColor == null)
             {
                 SelectedColor = Colors.FirstOrDefault();
+            }
+
+            SelectedMoveDirection = MoveDirections.FirstOrDefault(x => x.Value == settings.MoveDirection);
+
+            if (SelectedMoveDirection == null)
+            {
+                SelectedMoveDirection = MoveDirections.FirstOrDefault();
             }
         }
 
@@ -87,6 +103,11 @@ namespace ForTest.ViewModels
                 settings.StrokeColorName = SelectedColor.Name;
             }
             settings.Offset = Convert.ToDouble(Offset);
+
+            if (SelectedMoveDirection != null)
+            {
+                settings.MoveDirection = SelectedMoveDirection.Value;
+            }
 
             return settings;
         }
@@ -114,6 +135,22 @@ namespace ForTest.ViewModels
                     }
                 }
             }
+
+            return result;
+        }
+
+        private List<MoveDirectionItem> CreateMoveDirections()
+        {
+            List<MoveDirectionItem> result = new List<MoveDirectionItem>();
+
+            result.Add(new MoveDirectionItem(MoveDirection.Right, "Вправо"));
+            result.Add(new MoveDirectionItem(MoveDirection.Left, "Влево"));
+            result.Add(new MoveDirectionItem(MoveDirection.Down, "Вниз"));
+            result.Add(new MoveDirectionItem(MoveDirection.Up, "Вверх"));
+            result.Add(new MoveDirectionItem(MoveDirection.RightDown, "Вправо вниз"));
+            result.Add(new MoveDirectionItem(MoveDirection.RightUp, "Вправо вверх"));
+            result.Add(new MoveDirectionItem(MoveDirection.LeftDown, "Влево вниз"));
+            result.Add(new MoveDirectionItem(MoveDirection.LeftUp, "Влево вверх"));
 
             return result;
         }

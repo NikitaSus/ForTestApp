@@ -22,5 +22,7 @@ namespace ForTest.Models
         public double Y { get; set; } = 0;
 
         public double Offset {  get; set; } = 0;
+
+        public MoveDirection MoveDirection { get; set; } = MoveDirection.RightDown;
     }
 }

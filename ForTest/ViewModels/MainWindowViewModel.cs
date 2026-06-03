@@ -46,7 +46,7 @@ namespace ForTest.ViewModels
                 return;
 
             // Очищаем поле перед отрисовкой
-            Figures.Clear();
+            //Figures.Clear(); наверное не буду очищать. Дам возможность рисовать несколько элементов
 
             int count = Convert.ToInt32(FigureCount);
 
@@ -54,13 +54,8 @@ namespace ForTest.ViewModels
             {
                 Figure figure = CreateFigure(SelectedFigureKind.Value);
 
-                //// Смещение хардкорное
-                //figure.X = 50 + i * 20;
-                //figure.Y = 50 + i * 20;
-                //figure.X = figureSettings.X + i * 20;
-                //figure.Y = figureSettings.Y + i * 20;
-                figure.X = figureSettings.X + i * figureSettings.Offset;
-                figure.Y = figureSettings.Y + i * figureSettings.Offset;
+                // Смещение и позиционирование
+                SetFigurePosition(figure, i);
 
                 Figures.Add(figure);
             }
@@ -126,6 +121,51 @@ namespace ForTest.ViewModels
             figure.StrokeThickness = figureSettings.StrokeThickness;
 
             return figure;
+        }
+
+        private void SetFigurePosition(Figure figure, int index)
+        {
+            double offset = figureSettings.Offset;
+
+            figure.X = figureSettings.X;
+            figure.Y = figureSettings.Y;
+
+            if (figureSettings.MoveDirection == MoveDirection.Right)
+            {
+                figure.X = figureSettings.X + index * offset;
+            }
+            else if (figureSettings.MoveDirection == MoveDirection.Left)
+            {
+                figure.X = figureSettings.X - index * offset;
+            }
+            else if (figureSettings.MoveDirection == MoveDirection.Down)
+            {
+                figure.Y = figureSettings.Y + index * offset;
+            }
+            else if (figureSettings.MoveDirection == MoveDirection.Up)
+            {
+                figure.Y = figureSettings.Y - index * offset;
+            }
+            else if (figureSettings.MoveDirection == MoveDirection.RightDown)
+            {
+                figure.X = figureSettings.X + index * offset;
+                figure.Y = figureSettings.Y + index * offset;
+            }
+            else if (figureSettings.MoveDirection == MoveDirection.RightUp)
+            {
+                figure.X = figureSettings.X + index * offset;
+                figure.Y = figureSettings.Y - index * offset;
+            }
+            else if (figureSettings.MoveDirection == MoveDirection.LeftDown)
+            {
+                figure.X = figureSettings.X - index * offset;
+                figure.Y = figureSettings.Y + index * offset;
+            }
+            else if (figureSettings.MoveDirection == MoveDirection.LeftUp)
+            {
+                figure.X = figureSettings.X - index * offset;
+                figure.Y = figureSettings.Y - index * offset;
+            }
         }
     }
 }

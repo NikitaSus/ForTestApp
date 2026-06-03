@@ -95,10 +95,11 @@
                            Value="{Binding Offset, Mode=TwoWay}"/>
 
             <TextBlock Text="Направление движения"/>
-            <ComboBox>
-                <ComboBox.ItemTemplate>
+            <ComboBox ItemsSource="{Binding MoveDirections}"
+                      SelectedItem="{Binding SelectedMoveDirection, Mode=TwoWay}">
+            <ComboBox.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock Text="nt"/>
+                        <TextBlock Text="{Binding Description}"/>
                     </DataTemplate>
                 </ComboBox.ItemTemplate>
             </ComboBox>
